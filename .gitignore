@@ -6,8 +6,6 @@ logs/
 *.log
 
 # env files with real credentials — only the example/sample/local templates are safe to commit
-.env
-.env.*
 !.env.example
 
 branch_structure.json
@@ -20,3 +18,5 @@ temp_interactive_push.bat
 
 # EB log dumps (scripts/eb-logs.mjs)
 eb-logs/
+.gitignore
+config.bat

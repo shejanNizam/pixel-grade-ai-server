@@ -1,7 +1,7 @@
 {
   "name": "pixel-grade-ai-server",
   "version": "1.0.0",
-  "description": "Pixel Grade AI backend — Express + MongoDB + TypeScript API with auth, OTP, Redis, Socket.io, and Cloudinary",
+  "description": "Pixel Grade AI backend \u2014 Express + MongoDB + TypeScript API with auth, OTP, Redis, Socket.io, and Cloudinary",
   "main": "dist/server.js",
   "scripts": {
     "build": "tsc && node scripts/copy-email-templates.mjs",
