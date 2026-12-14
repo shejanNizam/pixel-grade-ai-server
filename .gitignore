@@ -6,6 +6,8 @@ logs/
 *.log
 
 # env files with real credentials — only the example/sample/local templates are safe to commit
+.env
+.env.local
 !.env.example
 
 branch_structure.json
